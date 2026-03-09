@@ -1,0 +1,32 @@
+{% extends "layout.html" %}
+{% block link %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+{% endblock link %}
+{% block content%}
+<div class="content-section">
+    <form action="" method='POST'>
+        {{ form.hidden_tag() }}
+        <div class="form-main">
+            <fieldset class="form-groups">
+                <legend>Create Account</legend><hr>
+                <div class="form-element">
+                    {{ form.email(placeholder="Enter email address") }}
+                </div>
+                <div class="form-element">
+                    {{ form.password(placeholder="Enter password") }}
+                </div>
+                <div class="form-element">
+                    {{ form.confirm_password(placeholder="Confirm password") }}
+                </div>
+            </fieldset>
+            {{ form.submit(class="signIn-btn") }}
+        </div>
+    </form>
+    <div>
+        <small>Already have an account? <a href="{{ url_for('login') }}">Sign In</a></small>
+    </div>
+</div>
+<div>
+    <button><a href="{{ url_for('oauth_authorize', provider='google') }}">Sign Up with Google</a></button>
+</div>
+{% endblock content %}

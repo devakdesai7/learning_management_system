@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% if title %}
+        <title>LearNova - {{ title }}</title>
+    {% else %}
+        <title>LearNova</title>
+    {% endif %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    {% block link %}{% endblock link %}
+</head>
+<body>
+    <nav class="navbar">
+        <div class="header">
+            <h1 class="logo"><a href="{{ url_for('home') }}">EduLearn</a></h1>
+            <ul class="nav-left-links">
+                <li><a href="{{ url_for('home') }}">Home</a></li>
+                <li><a href="{{ url_for('about') }}">About</a></li>
+            </ul>
+        </div>
+        <ul class="nav-right-links">
+            <li><a href="{{ url_for('login') }}">Login</a></li>
+            <li><a href="{{ url_for('register') }}">Register</a></li>            
+        </ul>
+    </nav>
+    <main class="main-content">
+        {% block content %}{% endblock content %}
+    </main>
+</body>
+</html>

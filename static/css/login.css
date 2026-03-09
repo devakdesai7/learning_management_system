@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.content-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 90vh;
+}
+.form-groups{
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+    border: none;
+}
+.form-element{
+    margin-bottom: 16px;
+}
+.form-element input{
+    font-size: 24px;
+    padding: 8px;
+}
+label{
+    font-size: 18px;
+}
+.signIn-btn{
+    padding: 8px 16px;
+    border: none;
+    background-color: aquamarine;
+    border-radius: 8px;
+    font-size: 18px;
+}
+.signIn-btn:hover{
+    background-color: rgb(33, 214, 154);
+}
+.form-element{
+    margin-bottom: 20px;
+}
+
+.form-groups legend{
+    font-size: 24px;
+}
+.form-main{
+    border: 2px solid aquamarine;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    display: flex;
+    flex-direction: column;
+}
+hr{
+    margin-top: -20px;
+    margin-bottom: 20px;
+}
